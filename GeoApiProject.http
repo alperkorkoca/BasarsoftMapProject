@@ -1,0 +1,6 @@
+@GeoApiProject_HostAddress = http://localhost:5119
+
+GET {{GeoApiProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
